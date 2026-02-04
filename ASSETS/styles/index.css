@@ -1,0 +1,148 @@
+:root{
+    --primary-color: rgb(112, 12, 12);
+  --secondary-color: rgb(29, 233, 29);
+  --auxilliary-color:white;
+  --padding-horizontal:100px;
+}
+html, body, h1, h3, p{
+margin: 0;
+font-family: 'Times New Roman', Times, serif;
+}
+nav{
+    background-color: var(--primary-color);
+    display: flex;
+    align-items:center;
+    padding-left: var(--padding-horizontal);
+    padding-right: var(--padding-horizontal);
+    padding-bottom: 10px;
+    padding-top: 10px;
+    justify-content: space-between;
+}
+nav>div>h1{
+    color:var(--auxilliary-color);
+    margin-left: 4px;
+}
+nav>div>a{
+    color: var(--auxilliary-color);
+    text-decoration: none;
+    margin: 10px 15px;
+}
+.logo{
+    display: inline-flex;
+}
+#homesection{
+    height: 80vh;
+    padding-left:var(--padding-horizontal);
+    padding-right: var(--padding-horizontal);
+    display: flex;
+    align-items: center;
+}
+#homesection>div{
+  width: 50vw;
+  padding-left: 128px;
+}
+#homesection>img{
+    aspect-ratio: 1/1;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    margin-left: 20%;
+}
+#homesection>div>h1{
+    margin: 0;
+    font-size: 64px;
+    color: var(--primary-color);
+}
+#homesection>div>p{
+    font-size: 30px;
+    margin: 0;
+    padding-bottom: 50px;
+    color:black;
+}
+#homesection>div>button{
+    all: unset;
+    background-color: var(--primary-color);
+    color:var(--auxilliary-color);
+    padding-left: 64px;
+    padding-right: 64px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    border-radius: 50px;
+    transition: 1s;
+}
+#homesection>div>button:hover{
+    background-color: var(--secondary-color);
+    color:var(--auxilliary-color);
+    cursor: pointer;
+}
+ #productsection{
+    height: 80vh;
+  }
+  #productsection>.projects{
+    display: flex;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left:400px;
+    padding-right:200PX;
+  }
+  #productsection>div>h1{
+    color: var(--primary-color);
+    font-size: 60px;
+    margin: 0;
+    text-align: center;
+  }
+  #productsection>div>p{
+    color:black;
+text-align: center;
+margin: 0;
+font-size: 20px;
+  }
+  #productsection>div>.card{
+    background-color:rgba(243, 240, 235, 0.76);
+    width: 311px;
+    height: 390px;
+    border-radius: 30px;
+    padding: 16px;
+    margin: 12px ;
+  }
+  #productsection>div>.card>img{
+    width: 100%;
+    height: 153px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 30px;
+    /* margin-left: 16px;
+    margin-right: 16px;
+    margin-top: 16px; */
+  }
+
+#productsection>div>.card>button{ 
+  all: unset;                                                             
+  background-color: var(--primary-color);
+  color: var(--auxilliary-color);
+  padding-left: 24px;
+  padding-right: 24px;
+  padding-top: 12px ;
+  padding-bottom: 12px;
+  border-radius: 50px;
+  transition: 1s;
+  width: 80%;
+  text-align: center;
+  margin-top: 16px;
+}
+#productsection>div>.card>button:hover{
+    background-color: var(--secondary-color);
+    color:var(--auxilliary-color);
+    cursor: pointer;
+}
+#productsection>div>.card>h3{
+  font-size: 35px;
+  color: var(--primary-color);
+  text-align: center;
+  margin-top: 16px;
+}
+#productsection>div>.card>p{
+  color:black;
+  font-size: 20px;
+  margin-top: 16px;
+}
