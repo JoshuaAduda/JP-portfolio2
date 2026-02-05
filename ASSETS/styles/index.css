@@ -161,9 +161,99 @@ font-size: 20px;
 #contactsection>form>h1{
   text-align: center;
   color: var(--primary-color);
+  font-size: 36px;
+  margin-top: 30px;
+  margin-bottom: 30px;
 }
-#contactsection>form>div{
+#contactsection>form>div>div{
   margin-top: 16px;
-  justify-content: space-between;
+  padding-left: 12px;
+  padding-right: 12px;
 }
-#contactsection>form>div{}
+#contactsection>form>.userMessage{
+  margin-top: 16px;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+#contactsection>form>.userNameEmail,.userAgeBirthday{
+  display: flex;
+}
+#contactsection>form>.userNameEmail,.userAgeBirthday>div>label{
+  font-weight: 500px;
+  color: black;
+}
+#contactsection>form> .userNameEmail>div>input{
+  all: unset;
+  border-radius: 12px;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  margin-top: 8px;
+  height: 30px;
+  width:25vw;
+  font-size: 14px;
+  background-color:white;
+  color:black;
+}
+#contactsection>form> .userAgeBirthday>div>input{
+  all: unset;
+  border-radius: 12px;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  margin-top: 8px;
+  height: 30px;
+  width:25vw;
+  font-size: 14px;
+  background-color:white;
+  color:black;
+}
+#contactsection>form>div>textarea{
+  all: unset;
+  border-radius: 12px;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  font-size: 14px;
+  background-color:white;
+  color: black;
+}
+#contactsection>form>button{
+    all: unset;
+    background-color: var(--primary-color);
+    color:var(--auxilliary-color);
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    padding-left: 24px;
+    padding-right: 24px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border-radius: 30px;
+    transition: 1s;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    margin-left: auto;
+    margin-right: auto;
+}
+#contactsection>form>button:hover{
+    background-color: var(--secondary-color);
+    color:var(--auxilliary-color);
+    cursor: pointer;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    padding-left: 24px;
+    padding-right: 24px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border-radius: 30px;
+    transition: 1s;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    margin-left: auto;
+    margin-right: auto;
+}

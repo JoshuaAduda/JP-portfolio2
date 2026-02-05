@@ -86,31 +86,39 @@
     <!-- contact form -->
       <form>
         <h1>User's Details</h1>
+        <hr>
+        <br>
+        <div class="userNameEmail">
         <!-- username input -->
         <div>
-          <label for="userName">Name:</label>
+          <label for="userName">Name:</label><br>
           <input type="text" name="userName" placeholder="eg.Joe Doek">
         </div>
         <!-- useremail -->
          <div>
-          <label for="userEmail">Email:</label>
+          <label for="userEmail">Email:</label><br>
           <input type="email" name="userEmail" placeholder="eg.example@example.com">
          </div>
+         </div>
+         <div class="userAgeBirthday">
          <!-- user age -->
           <div>
-            <label for="userAge">Age:</label>
-            <input type="number" placeholder="0" name="userAge">
+            <label for="userAge">Age:</label><br>
+            <input type="number" placeholder="0" name="userAge" min="0" max="150" required>
           </div>
           <!-- user birthday -->
            <div>
-            <label for="userDOB">Your Birthday:</label>
+            <label for="userDOB">Your Birthday:</label><br>
             <input type="date" name="userDOB">
            </div>
-           <!-- user file input -->
-           <div>
-            <label for="userFile">upload file:</label>
-            <input type="file" name="userFile">
-           </div>
+         </div>
+           
+                     <!-- user message -->
+            <div class="userMessage">
+              <label for="userMessage">Messsage:</label><br>
+            <textarea name="userMessage" placeholder="enter your message"></textarea>
+            </div>
+            <button>Submit</button>
     </form>
     </section>
     <footer>
